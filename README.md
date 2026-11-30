@@ -1,7 +1,7 @@
 # Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation (UCGA)
-This repository contains the author's implementation in PyTorch for the paper "Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation".
+This repository contains the author's implementation in PyTorch for the paper "Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation" published at IEEE TPAMI.
 # Environment Requirement
-The experiments were conducted on a single NVIDIA RTX 3090 GPU with 24GB memory. The required packages are as follows:
+The required packages are as follows:
 - python==3.8.17
 - torch==1.7.1
 - numpy==1.19.5
@@ -23,4 +23,4 @@ the variable "labels" represents a node label matrix.
 
 "train.py" is the open-set cross-network node classification over all 6 tasks.
 # Please cite our paper as:
-Zhihao Chen, Xiao Shen, Xiao Wang, Qingfeng Wang, and Xi Zhou, "Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation", IEEE Trans. Pattern Anal. Mach. Intell., 2026.
+Zhihao Chen, Xiao Shen, Xiao Wang, Qingfeng Wang, and Xi Zhou, "Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation", IEEE Trans. Pattern Anal. Mach. Intell., 2026. DOI: 10.1109/TPAMI.2026.3759479
